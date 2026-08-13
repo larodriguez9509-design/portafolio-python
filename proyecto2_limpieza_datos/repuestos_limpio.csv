@@ -1,0 +1,9 @@
+﻿Marca,Modelo,Anio,Numero_OEM,Nombre_pieza,Precio_proveedor,Revisar_nombre_pieza,Duplicado,Campos_faltantes,Necesita_revision
+Toyota,Corolla,2018.0,90915YZZD4,Filtro de Aceite,8.5,False,True,False,True
+Toyota,Corolla,2018.0,90915YZZD4,Filtro de Aceite,8.5,False,True,False,True
+Honda,Civic,2019.0,15400PLMA02,Filtro de Aceite,12.0,False,True,False,True
+Honda,Civic,2019.0,15400PLMA02,Filtro de Aceite,12.0,False,True,False,True
+Nissan,Sentra,,152081KT0A,Filtro de Aceite,9.75,False,False,True,True
+Toyota,Corolla,2018.0,90915YZZD4,Filtro de Aceite,8.5,False,True,False,True
+,X-Trail,2020.0,,Filtro de Cabina,15.0,False,False,True,True
+Mazda,CX-5,2021.0,PE0114302,Filtro de Aceite,,False,False,False,False
